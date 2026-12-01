@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A lightweight open-source mapping and GeoJSON toolkit.">
+  <title>OpenMap Tools</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">OPEN-SOURCE MAPPING TOOLKIT</p>
+      <h1>OpenMap Tools</h1>
+      <p class="subtitle">Explore places. Work with geographic data. Share your map.</p>
+    </div>
+    <a class="repo-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Map tools">
+      <form id="search-form" class="search">
+        <label class="sr-only" for="place-search">Search for a place</label>
+        <input id="place-search" type="search" placeholder="Search for a place…" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+      <div class="actions">
+        <button id="export-button" class="secondary" type="button">Export GeoJSON</button>
+        <label class="file-button secondary" for="import-file">Import GeoJSON</label>
+        <input id="import-file" type="file" accept=".json,.geojson,application/geo+json,application/json">
+        <button id="clear-button" class="quiet" type="button">Clear markers</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite">
+      Click on the map to add a marker, or search for a place.
+    </p>
+
+    <section class="map-frame" aria-label="Interactive map">
+      <div id="map"></div>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card">
+        <h2>Work with locations</h2>
+        <p>Add points directly on the map and build a small geographic dataset.</p>
+      </article>
+      <article class="info-card">
+        <h2>Open data formats</h2>
+        <p>Import and export GeoJSON so your data can be reused in other tools.</p>
+      </article>
+      <article class="info-card">
+        <h2>Built to improve</h2>
+        <p>This prototype is a starting point for community testing, documentation, and new integrations.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>OpenMap Tools · Community prototype</span>
+    <span>Map data © OpenStreetMap contributors</span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
